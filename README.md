@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0342-power-of-four) |
+| [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0507-perfect-number) |
 ## Recursion
 |  |
@@ -55,4 +56,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0191-number-of-1-bits) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
