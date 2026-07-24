@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [3945-digit-frequency-score](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3945-digit-frequency-score) |
 ## Two Pointers
 |  |
 | ------- |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0507-perfect-number) |
 | [2235-add-two-integers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2235-add-two-integers) |
 | [3099-harshad-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3099-harshad-number) |
+| [3945-digit-frequency-score](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
 | ------- |
