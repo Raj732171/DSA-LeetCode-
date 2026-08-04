@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0977-squares-of-a-sorted-array) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0977-squares-of-a-sorted-array) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0015-3sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3731-find-missing-elements](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3731-find-missing-elements) |
