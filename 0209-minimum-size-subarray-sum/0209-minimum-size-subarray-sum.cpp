@@ -6,7 +6,7 @@ public:
         int sum = 0 ;
 
         while(high <nums.size()){
-            sum = sum + nums[high];{
+            sum = sum + nums[high];
                 while(sum >= target){
                     int len = high - low +1;
                     res = min(res,len);
@@ -15,7 +15,7 @@ public:
                 }
                 high++;
        
-            }
+            
         }
    return (res == INT_MAX) ? 0 : res;
     }
