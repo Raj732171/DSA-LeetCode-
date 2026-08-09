@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0424-longest-repeating-character-replacement) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0904-fruit-into-baskets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0904-fruit-into-baskets) |
+| [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
 | [3731-find-missing-elements](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3731-find-missing-elements) |
 | [3945-digit-frequency-score](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3945-digit-frequency-score) |
 ## Two Pointers
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0507-perfect-number) |
+| [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
 | [1922-count-good-numbers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1922-count-good-numbers) |
 | [2235-add-two-integers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2413-smallest-even-multiple) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0977-squares-of-a-sorted-array) |
 | [1470-shuffle-the-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1470-shuffle-the-array) |
+| [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
 | [1816-truncate-sentence](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1816-truncate-sentence) |
 | [1920-build-array-from-permutation](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1920-build-array-from-permutation) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -149,4 +152,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0209-minimum-size-subarray-sum) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
