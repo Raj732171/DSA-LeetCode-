@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2942-find-words-containing-character](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3110-score-of-a-string) |
+| [3498-reverse-degree-of-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Simulation
 |  |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3498-reverse-degree-of-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3701-compute-alternating-sum) |
 ## Number Theory
 |  |
