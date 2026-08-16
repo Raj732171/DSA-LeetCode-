@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0258-add-digits) |
@@ -249,9 +250,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 ## Matrix
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1672-richest-customer-wealth) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
