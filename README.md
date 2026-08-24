@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2427-number-of-common-factors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2651-calculate-delayed-arrival-time](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2894-divisible-and-non-divisible-sums-difference) |
