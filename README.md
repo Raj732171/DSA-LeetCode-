@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3794-reverse-string-prefix) |
+| [3931-check-adjacent-digit-differences](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3931-check-adjacent-digit-differences) |
 ## Simulation
 |  |
 | ------- |
