@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0904-fruit-into-baskets) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
+| [1748-sum-of-unique-elements](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1748-sum-of-unique-elements) |
 | [2540-minimum-common-value](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2540-minimum-common-value) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3146-permutation-difference-between-two-strings](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3146-permutation-difference-between-two-strings) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1534-count-good-triplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1534-count-good-triplets) |
 | [1672-richest-customer-wealth](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1732-find-the-highest-altitude) |
+| [1748-sum-of-unique-elements](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1748-sum-of-unique-elements) |
 | [1816-truncate-sentence](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1816-truncate-sentence) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1920-build-array-from-permutation](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1920-build-array-from-permutation) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
+| [1748-sum-of-unique-elements](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1748-sum-of-unique-elements) |
 | [3467-transform-array-by-parity](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3467-transform-array-by-parity) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Linked List
