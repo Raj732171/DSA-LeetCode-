@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
 | [1688-count-of-matches-in-tournament](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1688-count-of-matches-in-tournament) |
 | [1922-count-good-numbers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1922-count-good-numbers) |
+| [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 | [2235-add-two-integers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2427-number-of-common-factors) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 | [2413-smallest-even-multiple](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2427-number-of-common-factors) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1534-count-good-triplets) |
+| [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2367-number-of-arithmetic-triplets) |
 | [2427-number-of-common-factors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -400,4 +403,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1025-divisor-game) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
