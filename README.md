@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0142-linked-list-cycle-ii) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0053-maximum-subarray) |
