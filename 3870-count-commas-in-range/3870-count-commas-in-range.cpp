@@ -1,18 +1,16 @@
 class Solution {
 public:
-    int countCommas(int n) {
-        int ans = 0;
+    long long countCommas(long long n) {
+        long long ans = 0;
 
-        for(int i = 1; i <= n; i++) {
-            if(i >= 1000)
-                ans++;
+        if(n >= 1000)
+            ans += n - 999;
 
-            if(i >= 1000000)
-                ans++;
+        if(n >= 1000000)
+            ans += 2 * (n - 999999);
 
-            if(i >= 1000000000)
-                ans++;
-        }
+        if(n >= 1000000000)
+            ans += 3 * (n - 999999999);
 
         return ans;
     }
