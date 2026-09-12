@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0575-distribute-candies) |
 | [0724-find-pivot-index](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0860-lemonade-change](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1051-height-checker) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0561-array-partition) |
+| [0860-lemonade-change](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1323-maximum-69-number) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
