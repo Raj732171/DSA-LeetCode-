@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0424-longest-repeating-character-replacement) |
+| [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 | [1108-defanging-an-ip-address](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1108-defanging-an-ip-address) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0561-array-partition) |
+| [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1323-maximum-69-number) |
@@ -397,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0509-fibonacci-number) |
+| [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 | [1025-divisor-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1025-divisor-game) |
 ## Matrix
 |  |
@@ -466,4 +469,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0387-first-unique-character-in-a-string) |
+## Stack
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->
