@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0509-fibonacci-number) |
+| [0836-rectangle-overlap](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1025-divisor-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1323-maximum-69-number) |
@@ -481,4 +482,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
