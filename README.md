@@ -481,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0155-min-stack) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
 |  |
@@ -490,4 +491,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0836-rectangle-overlap) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
