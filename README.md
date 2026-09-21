@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0162-find-peak-element) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0509-fibonacci-number) |
