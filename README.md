@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0349-intersection-of-two-arrays) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0191-number-of-1-bits) |
 ## String
 |  |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0349-intersection-of-two-arrays) |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -375,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0387-first-unique-character-in-a-string) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
@@ -523,4 +528,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0496-next-greater-element-i) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
