@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2119-a-number-after-a-double-reversal) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2235-add-two-integers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2427-number-of-common-factors) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2553-separate-the-digits-in-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0258-add-digits) |
 | [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2413-smallest-even-multiple](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2427-number-of-common-factors) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -293,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2367-number-of-arithmetic-triplets) |
 | [2540-minimum-common-value](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2553-separate-the-digits-in-an-array) |
@@ -544,4 +548,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0229-majority-element-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2221-find-triangular-sum-of-an-array) |
 <!---LeetCode Topics End-->
