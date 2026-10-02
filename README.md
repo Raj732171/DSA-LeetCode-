@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0006-zigzag-conversion) |
+| [0022-generate-parentheses](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0058-length-of-last-word) |
 | [0387-first-unique-character-in-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
@@ -442,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0070-climbing-stairs) |
@@ -529,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Geometry
@@ -552,4 +555,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2221-find-triangular-sum-of-an-array) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
