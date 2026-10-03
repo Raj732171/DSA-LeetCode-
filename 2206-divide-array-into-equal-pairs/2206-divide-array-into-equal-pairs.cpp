@@ -1,14 +1,14 @@
 class Solution {
 public:
     bool divideArray(vector<int>& nums) {
-        int cnt = 0;
-        for(int i = 0; i<nums.size();i++){
-            for(int j = 0; j<nums.size();j++){
-                if(nums[i] == nums[j]){
-                    cnt++;
-                }
-            }
-            if(cnt % 2 != 0){
+        unordered_map<int, int> mp;
+
+        for(int i = 0; i < nums.size(); i++) {
+            mp[nums[i]]++;
+        }
+
+        for(auto x : mp) {
+            if(x.second % 2 != 0) {
                 return false;
             }
         }
