@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1108-defanging-an-ip-address](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1108-defanging-an-ip-address) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0860-lemonade-change) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1323-maximum-69-number) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
@@ -546,12 +548,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Geometry
 |  |
