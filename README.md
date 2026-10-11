@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0424-longest-repeating-character-replacement) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0575-distribute-candies) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0496-next-greater-element-i) |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0977-squares-of-a-sorted-array) |
