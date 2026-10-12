@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1512-number-of-good-pairs) |
 | [1688-count-of-matches-in-tournament](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1688-count-of-matches-in-tournament) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1922-count-good-numbers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1922-count-good-numbers) |
 | [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1816-truncate-sentence](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1816-truncate-sentence) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1920-build-array-from-permutation](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1920-build-array-from-permutation) |
@@ -591,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0836-rectangle-overlap) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 ## Design
 |  |
 | ------- |
