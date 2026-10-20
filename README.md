@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1922-count-good-numbers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1922-count-good-numbers) |
+| [1925-count-square-sum-triples](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1925-count-square-sum-triples) |
 | [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2119-a-number-after-a-double-reversal) |
@@ -439,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1534-count-good-triplets) |
+| [1925-count-square-sum-triples](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1925-count-square-sum-triples) |
 | [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
 | [1995-count-special-quadruplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1995-count-special-quadruplets) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2367-number-of-arithmetic-triplets) |
