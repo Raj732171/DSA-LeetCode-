@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1480-running-sum-of-1d-array) |
