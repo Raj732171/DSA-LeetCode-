@@ -1,18 +1,10 @@
 class Solution {
 public:
     int pivotInteger(int n) {
-        for(int i = 1; i<=n;i++){
-          int left =0;
-          int right=0;
-          for(int j = 1;j<=i;j++){
-            left +=j;
-          }
-          for(int j = i ;j<=n;j++){
-            right +=j;
-          }
-          if(right == left){
-            return i;
-          }
+        int total = n*(n+1)/2;
+        int x = sqrt(total);
+        if(x*x ==total){
+            return x;
         }
         return -1;
     }
