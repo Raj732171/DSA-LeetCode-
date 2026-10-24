@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2469-convert-the-temperature) |
+| [2485-find-the-pivot-integer](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2652-sum-multiples) |
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1732-find-the-highest-altitude) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1991-find-the-middle-index-in-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1991-find-the-middle-index-in-array) |
+| [2485-find-the-pivot-integer](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2485-find-the-pivot-integer) |
 | [2574-left-and-right-sum-differences](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2574-left-and-right-sum-differences) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3432-count-partitions-with-even-sum-difference) |
