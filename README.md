@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3794-reverse-string-prefix](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Tree
 |  |
 | ------- |
@@ -419,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3903-smallest-stable-index-i) |
 | [3917-count-indices-with-opposite-parity](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3917-count-indices-with-opposite-parity) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Sorting
 |  |
 | ------- |
