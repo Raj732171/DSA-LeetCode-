@@ -1,16 +1,15 @@
 class Solution {
 public:
     bool canAliceWin(vector<int>& nums) {
-        int alice =0;
-        int bob =0;
+     int sum =0;
         for(int i =0;i<nums.size();i++){
             if(nums[i]<=9){
-                alice+=nums[i];
+               sum+=nums[i];
             }
             else{
-                bob+=nums[i];
+                sum-=nums[i];
             }
         }
-       return alice !=bob;
+       return sum !=0;
     }
 };
