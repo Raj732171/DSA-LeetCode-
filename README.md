@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
+| [0504-base-7](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0836-rectangle-overlap) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0434-number-of-segments-in-a-string) |
+| [0504-base-7](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0504-base-7) |
 | [0541-reverse-string-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0541-reverse-string-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0709-to-lower-case) |
