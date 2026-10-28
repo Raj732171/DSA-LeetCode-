@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2367-number-of-arithmetic-triplets) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2460-apply-operations-to-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2460-apply-operations-to-an-array) |
 | [2540-minimum-common-value](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2540-minimum-common-value) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2390-removing-stars-from-a-string) |
+| [2460-apply-operations-to-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2460-apply-operations-to-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2553-separate-the-digits-in-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2367-number-of-arithmetic-triplets) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2460-apply-operations-to-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2460-apply-operations-to-an-array) |
 | [2540-minimum-common-value](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2553-separate-the-digits-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2574-left-and-right-sum-differences) |
