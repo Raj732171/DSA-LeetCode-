@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1688-count-of-matches-in-tournament](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1688-count-of-matches-in-tournament) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+| [1837-sum-of-digits-in-base-k](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1837-sum-of-digits-in-base-k) |
 | [1922-count-good-numbers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1922-count-good-numbers) |
 | [1925-count-square-sum-triples](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1925-count-square-sum-triples) |
 | [1952-three-divisors](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1952-three-divisors) |
