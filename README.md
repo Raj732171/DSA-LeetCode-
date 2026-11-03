@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0268-missing-number) |
+| [0275-h-index-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0275-h-index-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0367-valid-perfect-square) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0274-h-index) |
+| [0275-h-index-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0275-h-index-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0442-find-all-duplicates-in-an-array) |
