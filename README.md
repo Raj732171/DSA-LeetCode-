@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0509-fibonacci-number) |
+| [0553-optimal-division](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0553-optimal-division) |
 | [0728-self-dividing-numbers](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1025-divisor-game) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0540-single-element-in-a-sorted-array) |
+| [0553-optimal-division](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0553-optimal-division) |
 | [0561-array-partition](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0575-distribute-candies) |
 | [0643-maximum-average-subarray-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0643-maximum-average-subarray-i) |
@@ -629,6 +631,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0509-fibonacci-number) |
+| [0553-optimal-division](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0553-optimal-division) |
 | [0678-valid-parenthesis-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0678-valid-parenthesis-string) |
 | [1025-divisor-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1025-divisor-game) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
