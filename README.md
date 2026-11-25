@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3345-smallest-divisible-digit-product-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
+| [3492-maximum-containers-on-a-ship](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3492-maximum-containers-on-a-ship) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3516-find-closest-person](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3516-find-closest-person) |
 | [3536-maximum-product-of-two-digits](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3536-maximum-product-of-two-digits) |
