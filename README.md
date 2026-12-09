@@ -488,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3917-count-indices-with-opposite-parity](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3917-count-indices-with-opposite-parity) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3978-unique-middle-element](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3978-unique-middle-element) |
+| [4062-transform-array-using-pair-operations](https://github.com/Raj732171/DSA-LeetCode-/tree/master/4062-transform-array-using-pair-operations) |
 ## Sorting
 |  |
 | ------- |
@@ -696,6 +697,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1025-divisor-game) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3674-minimum-operations-to-equalize-array) |
+| [4062-transform-array-using-pair-operations](https://github.com/Raj732171/DSA-LeetCode-/tree/master/4062-transform-array-using-pair-operations) |
 ## Minimax
 |  |
 | ------- |
