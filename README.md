@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2206-divide-array-into-equal-pairs) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Raj732171/DSA-LeetCode-/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [3674-minimum-operations-to-equalize-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Math
 |  |
 | ------- |
@@ -474,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3668-restore-finishing-order](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3668-restore-finishing-order) |
+| [3674-minimum-operations-to-equalize-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3683-earliest-time-to-finish-one-task](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3701-compute-alternating-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3701-compute-alternating-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -693,6 +695,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Raj732171/DSA-LeetCode-/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Raj732171/DSA-LeetCode-/tree/master/1025-divisor-game) |
+| [3674-minimum-operations-to-equalize-array](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Minimax
 |  |
 | ------- |
