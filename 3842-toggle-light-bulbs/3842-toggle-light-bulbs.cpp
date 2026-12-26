@@ -19,8 +19,8 @@ public:
                     ans.push_back(bulbs[i]);
                 }
             }
-            sort(ans.begin(),ans.end());
         }
+            sort(ans.begin(),ans.end());
         return ans;
     }
 };
