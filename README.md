@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3945-digit-frequency-score) |
 ## Recursion
@@ -321,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-reverse-string-prefix](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3794-reverse-string-prefix) |
 | [3856-trim-trailing-vowels](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3931-check-adjacent-digit-differences) |
 ## Simulation
 |  |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Raj732171/DSA-LeetCode-/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
